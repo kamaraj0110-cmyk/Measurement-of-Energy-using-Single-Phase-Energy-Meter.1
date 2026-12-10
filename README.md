@@ -1,3 +1,6 @@
+## Name: T.kamaraj
+## Reg : 212223030016
+
 # Aim:
 To measure energy using Single Phase Energy Meter
 
