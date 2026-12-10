@@ -52,7 +52,7 @@ Enter the no. of times Green LED blinks in 1min(Meter Counter):
 
 
 ## Result
-
+Thus, the energy consumed by the load was measured using a single-phase energy meter, and the actual energy consumption was compared with the recorded energy to determine the relative error.
 
 
 
